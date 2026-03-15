@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bac Lettre</title>
+</head>
+<style>
+    input{
+        transition: 0.35s;
+        margin-top: 1px;
+        height: 50px;
+        border: 2.5px solid blueviolet;
+        border-radius: 40px;
+        width: 185px;
+        text-align: center;
+        font-weight: 900;
+        margin-bottom: 20px;
+        background: none;
+        color: white;
+        box-shadow: 2px 5px 5px blueviolet;
+    }
+    #ar{margin-right: 100px;}
+    #hisgeo{margin-right: 100px;}
+    #ph{margin-right: 100px;}
+    #en{margin-right: 100px;}
+    #sport{margin-right: 100px;}
+    input:focus{
+        transform: scaleX(1.07);
+        border-radius: 25px;
+        outline-color: #2ecc71;
+        box-shadow: 4px 4px 4px #2ecc71;
+    }
+    body{
+        background-color: black;
+    }
+    h1{
+        color: white;
+        font-weight: lighter;
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    }
+    fieldset{margin-top: 100px;
+        width: 530px;
+        height: 500px;
+        border-radius: 20px;
+        margin-bottom: 65px;
+        box-shadow: 2px 5px 5px  white;
+    }
+    legend{color: #2ecc71;
+        font-weight: 900;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        font-size: xx-large;
+    }
+    div{margin-top: 40px;}
+    button{
+                padding: 20px 40px 20px 40px;
+        color: #2ecc71;
+        background: none;
+        border: 3px solid #2ecc71;
+        font-weight: 1000;
+        border-radius: 40px;
+        transition: 0.3s;
+        margin-bottom: 35px;
+    }
+    button:hover{
+                background-color: #2ecc71;
+        color: rgb(255, 255, 255);
+        transform: scaleX(1.1);
+    }
+    button:active{
+        transform: scale(0.9);
+    }
+    #divv{
+        height: 40px;
+        width: 200px;
+        
+        border-radius: 7px;
+        border: 3px solid blueviolet;
+        box-shadow: 3px 3px 3px blueviolet;
+        color: white;
+        text-align: center;
+        font-weight: 900;
+        margin-top: 0;
+        padding-top: 17px;
+        padding-bottom: 17px;
+        font-size: 30px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    label{
+        color: rgb(146, 146, 146);
+        font-weight: 900;
+        position: absolute;
+        transition: 200ms;
+        cursor: text;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    }
+    #lbl1{
+        position: absolute;
+        left: 450px;
+        top: 205px;
+
+    }
+    #lbl2{
+        position: absolute;
+        left: 740px;
+        top: 205px;
+
+    }
+    #lbl3{
+        position: absolute;
+        left: 450px;
+        top: 284px;
+    }
+    #lbl4{
+        left: 730px;
+        top: 284px;
+    }
+    #lbl5{
+        left: 710px;
+        top: 285px;
+    }
+    #lbl6{
+        left: 595px;
+        top: 363px;
+    }
+    #lbl7{
+        left: 432px;
+        top: 440px;
+    }
+    #lbl8{
+        left: 743px;
+        top: 440px;
+    }
+    #dis{
+        position: absolute;
+        left: 800px;
+        top: 440px;
+        height: 20px;
+        width: 20px;
+        box-shadow: none;
+    }
+    #lbl9{
+        top: 517px;
+        left: 444px;
+
+    }
+    #lbl10{
+        top: 520px;
+        left: 727px;
+    }
+    #lbl11{
+        top: 590px;
+        left: 592px;
+    }
+    #sport{
+        position: absolute;
+        left: 680px;
+    }
+    #hisgeo{
+        margin-left: 100px;
+    }
+    #philo{margin-right: 300px;}
+    #option{margin-right: 100px;}
+    
+
+</style>
+    <body>
+    <center>
+        
+        
+        <fieldset>
+            <legend align="center">Calculer moyenne bac Lettres</legend>
+            <div>
+                <input type="number" name="" id="ar" onclick="i1()">
+                <label for="ar" id="lbl1">Arabe</label>
+                <input type="number" name="" id="fr" onclick="i2()"><br>
+                <label for="fr" id="lbl2">Francais</label>
+                <input type="number" name="" id="en" onclick="i3()">
+                <label for="en" id="lbl3">Anglais</label>
+                
+                <input type="number" name="" id="isl" onclick="i5()">
+                <label for="isl" id="lbl5">Pensée Islamique</label>
+                <input type="number" name="" id="hisgeo" onclick="i6()"><br>
+                <label for="hisgeo" id="lbl6">His-Geo</label>
+                <input type="number" name="" id="philo" onclick="i7()">
+                <label for="philo" id="lbl7">Philosophie</label>
+                <input type="number" name="" id="sport" onclick="i8()"><br>
+                <label for="sport" id="lbl8">Sport</label><input type="checkbox" name="" id="dis">
+                <input type="number" name="" id="option" onclick="i9()">
+                <label for="option" id="lbl9">Option</label>
+                <input type="number" name="" id="info" onclick="i10()" ><br>
+                <label for="info" id="lbl10">Informatique</label>
+                
+
+            </div>
+        </fieldset>
+        <button onclick="calcbm()">
+            CALCULER MOYEN
+        </button>
+        <div id="divv">
+            00.00
+        </div>
+        
+     </center>
+</body>
+<script>
+    function i1(){
+        let lbl1 = document.getElementById("lbl1");
+        lbl1.style.color = "#2ecc71";
+        lbl1.style.transform = "translateY(-30px)";
+        lbl1.style.backgroundColor = "black";
+        lbl1.style.paddingLeft = "5px";
+        lbl1.style.paddingRight = "5px";
+    }
+    function i2(){
+        let lbl2 = document.getElementById("lbl2");
+        lbl2.style.color = "#2ecc71";
+        lbl2.style.transform = "translateY(-30px)";
+        lbl2.style.backgroundColor = "black";
+        lbl2.style.paddingLeft = "5px";
+        lbl2.style.paddingRight = "5px";
+    }
+    function i3(){
+        let lbl3 = 
+    document.getElementById("lbl3");
+        lbl3.style.color = "#2ecc71";
+        lbl3.style.transform = "translateY(-30px)";
+        lbl3.style.backgroundColor = "black";
+        lbl3.style.paddingLeft = "5px";
+        lbl3.style.paddingRight = "5px";
+    }
+    function i4(){
+        let lbl4 = document.getElementById("lbl4");
+        lbl4.style.color = "#2ecc71";
+        lbl4.style.transform = "translateY(-30px)";
+        lbl4.style.backgroundColor = "black";
+        lbl4.style.paddingLeft = "5px";
+        lbl4.style.paddingRight = "5px";
+    }
+    function i5(){
+        let lbl5 = document.getElementById("lbl5");
+        lbl5.style.color = "#2ecc71";
+        lbl5.style.transform = "translateY(-30px)";
+        lbl5.style.left = "710px"
+        lbl5.style.backgroundColor = "black";
+        lbl5.style.paddingLeft = "5px";
+        lbl5.style.paddingRight = "5px";
+    }
+    function i6(){
+        let lbl6 = document.getElementById("lbl6");
+        lbl6.style.color = "#2ecc71";
+        lbl6.style.transform = "translateY(-30px)";
+        lbl6.style.backgroundColor = "black";
+        lbl6.style.paddingLeft = "5px";
+        lbl6.style.paddingRight = "5px";
+    }
+    function i7(){
+        let lbl7 = document.getElementById("lbl7");
+        lbl7.style.color = "#2ecc71";
+        lbl7.style.transform = "translateY(-30px)";
+        lbl7.style.left = "432px"
+        lbl7.style.backgroundColor = "black";
+        lbl7.style.paddingLeft = "5px";
+        lbl7.style.paddingRight = "5px";
+    }
+    function i8(){
+        let lbl8 = document.getElementById("lbl8");
+        lbl8.style.color = "#2ecc71";
+        lbl8.style.transform = "translateY(-30px)";
+        lbl8.style.backgroundColor = "black";
+        lbl8.style.paddingLeft = "5px";
+        lbl8.style.paddingRight = "5px";
+    }
+    function i9(){
+        let lbl9 = document.getElementById("lbl9");
+        lbl9.style.color = "#2ecc71";
+        lbl9.style.transform = "translateY(-30px)";
+        lbl9.style.backgroundColor = "black";
+        lbl9.style.paddingLeft = "5px";
+        lbl9.style.paddingRight = "5px";
+    }
+    function i10(){
+        let lbl10 = document.getElementById("lbl10");
+        lbl10.style.color = "#2ecc71";
+        lbl10.style.transform = "translateY(-30px)";
+        lbl10.style.backgroundColor = "black";
+        lbl10.style.paddingLeft = "5px";
+        lbl10.style.paddingRight = "5px";
+
+
+
+    }
+    
+    function disp(){
+        disp = document.getElementById("dis").checked;
+        inp = document.getElementById("sport");
+        if (disp) {
+            inp.style.opacity = "0.4";
+            
+        }else{
+            inp.style.opacity = "1";
+        }
+    }
+    
+    
+        function calcbm(){
+
+            let ar = parseFloat(document.getElementById("ar").value) || 0;
+            let fr = parseFloat(document.getElementById("fr").value) || 0;
+            let hisgeo = parseFloat(document.getElementById("hisgeo").value) || 0;
+            let isl = parseFloat(document.getElementById("isl").value) || 0;
+            
+            let en = parseFloat(document.getElementById("en").value) || 0;
+            let philo = parseFloat(document.getElementById("philo").value) || 0;
+            let sport = parseFloat(document.getElementById("sport").value) || 0;
+            let option = parseFloat(document.getElementById("option").value) || 0;
+            let info = parseFloat(document.getElementById("info").value) || 0;
+            let dis = document.getElementById("dis").checked;
+            let total;
+            let coef;
+            if (dis) {
+                coef = 21;
+                total = (ar*4 + fr*3 + en*3 + hisgeo*4 + isl*2 + philo*3 + option + info)
+            } else {
+                coef = 22;
+                total = (ar*4 + fr*3 + en*3 + hisgeo*4 + isl*2 + philo*3 + sport + option + info)
+            }
+            let moy = total / coef;
+            let div = document.getElementById("divv");
+            div.innerHTML= moy.toFixed(2);
+            
+        }
+
+
+    
+
+
+
+</script>
+</html>
